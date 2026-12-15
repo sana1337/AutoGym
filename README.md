@@ -1,6 +1,6 @@
 # AutoGym
 
-[下载 AutoGym.exe](https://github.com/sana1337/AutoGym/raw/refs/heads/main/AutoGym.exe) · Windows x64 单文件托盘程序
+[下载最新版 AutoGym.exe](https://github.com/sana1337/AutoGym/releases/latest/download/AutoGym.exe) · [历史版本](https://github.com/sana1337/AutoGym/releases) · Windows x64 单文件托盘程序
 
 ## 使用
 
